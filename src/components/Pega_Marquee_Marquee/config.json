@@ -1,0 +1,144 @@
+{
+  "name": "Pega_Marquee_Marquee",
+  "label": "Marquee",
+  "description": "Marquee",
+  "organization": "Pega",
+  "version": "1.0.0",
+  "library": "Marquee",
+  "allowedApplications": [],
+  "componentKey": "Pega_Marquee_Marquee",
+  "type": "Field",
+  "subtype": "Text",
+  "properties": [
+    {
+      "name": "label",
+      "label": "Label value",
+      "format": "TEXT"
+    },
+    {
+      "name": "placeholder",
+      "label": "Placeholder",
+      "format": "TEXT"
+    },
+    {
+      "name": "direction",
+      "label": "Direction",
+      "format": "SELECT",
+      "defaultValue": "left",
+      "source": [
+        { "key": "left", "value": "Left" },
+        { "key": "right", "value": "Right" },
+        { "key": "up", "value": "Up" },
+        { "key": "down", "value": "Down" }
+      ]
+    },
+    {
+      "name": "lng",
+      "label": "lng",
+      "format": "SELECT",
+      "defaultValue": "en",
+      "source": [
+        { "key": "en", "value": "en" },
+        { "key": "hi", "value": "hi" },
+        { "key": "fr", "value": "fr" }
+      ]
+    },
+    {
+      "name": "speed",
+      "label": "Speed",
+      "format": "NUMBER",
+      "defaultValue": 100
+    },
+    {
+      "name": "delay",
+      "label": "Delay",
+      "format": "NUMBER",
+      "defaultValue": 0
+    },
+    {
+      "name": "loop",
+      "label": "Loop",
+      "format": "NUMBER",
+      "defaultValue": 0
+    },
+    {
+      "name": "gradient",
+      "label": "Gradient",
+      "format": "BOOLEAN",
+      "defaultValue": false
+    },
+    {
+      "name": "gradientColor",
+      "label": "Gradient Color",
+      "format": "TEXT",
+      "defaultValue": "#000000"
+    },
+    {
+      "name": "pauseOnClick",
+      "label": "PauseOnClick",
+      "format": "BOOLEAN",
+      "defaultValue": false
+    },
+    {
+      "name": "pauseOnHover",
+      "label": "PauseOnHover",
+      "format": "BOOLEAN",
+      "defaultValue": false
+    },
+    {
+      "name": "fontColor",
+      "label": "Font Color",
+      "format": "TEXT",
+      "defaultValue": "#FFF"
+    },
+    {
+      "name": "fontsize",
+      "label": "Font Size",
+      "format": "TEXT",
+      "defaultValue": "medium"
+    },
+    {
+      "name": "fontWeight",
+      "label": "font weight",
+      "format": "SELECT",
+      "defaultValue": "bold",
+      "source": [
+        {
+          "key": "normal",
+          "value": "Normal"
+        },
+        {
+          "key": "bold",
+          "value": "Bold"
+        }
+      ]
+    },
+    {
+      "name": "fontStyle",
+      "label": "Font Style",
+      "format": "SELECT",
+      "defaultValue": "normal",
+      "source": [
+        {
+          "key": "normal",
+          "value": "Normal"
+        },
+        {
+          "key": "italic",
+          "value": "Italic"
+        },
+        {
+          "key": "oblique",
+          "value": "oblique"
+        }
+      ]
+    },
+    {
+      "name": "gradientWidth",
+      "label": "Gradient Width",
+      "format": "NUMBER",
+      "defaultValue": 200
+    }
+  ],
+  "defaultConfig": {}
+}

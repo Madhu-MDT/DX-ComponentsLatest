@@ -1,0 +1,23 @@
+import { Meta, Story, Canvas } from "@storybook/blocks";
+import * as CalculatorStories from "./demo.stories";
+
+<Meta of={CalculatorStories} />
+
+# Calculator Extension
+
+A scientific calculator component that allows users to perform basic and scientific calculations.
+It supports two modes: **Normal** and **Scientific**.
+
+## Props
+
+| Prop      | Type    | Description               |
+| --------- | ------- | ------------------------- |
+| label     | string  | Label for the field       |
+| value     | string  | Current value (result)    |
+| hideLabel | boolean | Whether to hide the label |
+| readOnly  | boolean | Read-only state           |
+| disabled  | boolean | Disabled state            |
+
+## Usage
+
+Add this component to your form to provide calculator functionality. The result of the calculation is stored in the associated property value.

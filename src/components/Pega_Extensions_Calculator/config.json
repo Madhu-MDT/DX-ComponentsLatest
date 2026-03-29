@@ -1,0 +1,56 @@
+{
+  "name": "Pega_Extensions_Calculator",
+  "label": "Calculator",
+  "description": "A scientific calculator component with normal and scientific modes.",
+  "organization": "Pega",
+  "version": "1.0.0",
+  "library": "Extensions",
+  "allowedApplications": [],
+  "componentKey": "Pega_Extensions_Calculator",
+  "type": "Field",
+  "subtype": "Text",
+  "properties": [
+    {
+      "name": "label",
+      "label": "Field label",
+      "format": "TEXT",
+      "required": true
+    },
+    {
+      "name": "hideLabel",
+      "label": "Hide label",
+      "format": "BOOLEAN"
+    },
+    {
+      "label": "Display settings",
+      "format": "GROUP",
+      "properties": [
+        {
+          "name": "gradientColor1",
+          "label": "Gradient Start Color (Hex)",
+          "format": "TEXT"
+        },
+        {
+          "name": "gradientColor2",
+          "label": "Gradient End Color (Hex)",
+          "format": "TEXT"
+        }
+      ]
+    },
+    {
+      "label": "Advanced",
+      "format": "GROUP",
+      "collapsible": true,
+      "properties": [
+        {
+          "name": "testId",
+          "label": "Test ID",
+          "format": "TEXT"
+        }
+      ]
+    }
+  ],
+  "defaultConfig": {
+    "isFormWidth": true
+  }
+}
